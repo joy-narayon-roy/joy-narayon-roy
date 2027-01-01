@@ -3,7 +3,7 @@
 
 - 🔭 I’m currently working on Web Development
 - 🌱 I’m currently learning Figma and MERN Stack
-- 📫 How to reach me: https://www.facebook.com/joy.roy.17
+- 📫 How to reach me: https://www.facebook.com/joyroy.my
 - ⚡ Fun fact: I am still a learner
 <!--
 - 👯 I’m looking to collaborate on ...
